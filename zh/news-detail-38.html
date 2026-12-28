@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>模具用废了才后悔没早保养？这套几十万的模具"带伤"生产一个月，一崩就是十几万——给每套模具装上「模次表」，寿命到点自动报警 | 普托云联</title>
+<meta name="description" content="一套精密模具几十万上百万，是全厂最贵的资产，却常常管得最粗：模次靠人记、保养靠感觉、带伤没人发现，模具崩了才追悔莫及。MES 模具管理：模次自动计数、寿命到点预警、保养维修留痕、超限锁机拦截，让每套模具都有一张「模次表」。">
+<meta name="keywords" content="模具管理,模具寿命,模次计数,模具保养,模修记录,崩模,模具报废,注塑模具,注塑厂,工厂管理,MES,普托云联">
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+/* Article page styles */
+.article-hero { background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 50%, #0ea5e9 100%); padding: 60px 0 40px; color: #fff; }
+.article-hero .container { max-width: 760px; }
+.article-hero .article-tag { background: rgba(255,255,255,0.2); color: #fff; padding: 4px 14px; border-radius: 100px; font-size: 12px; font-weight: 600; display: inline-block; margin-bottom: 12px; }
+.article-hero h1 { font-size: 32px; font-weight: 800; line-height: 1.4; margin-bottom: 12px; }
+.article-hero .article-date { font-size: 14px; opacity: 0.8; }
+.article-body { max-width: 720px; margin: 0 auto; padding: 40px 0; line-height: 1.9; font-size: 17px; color: #333; }
+.article-body p { margin-bottom: 20px; }
+.article-body .highlight { color: #c00; font-weight: 600; font-size: 20px; }
+.article-body .quote-box { background: #f5f7fa; border-left: 4px solid #1a73e8; padding: 20px; margin: 24px 0; border-radius: 0 6px 6px 0; }
+.article-body .scenario-box { background: #fff8e1; border: 1px solid #ffe082; padding: 24px; margin: 24px 0; border-radius: 8px; }
+.article-body .scenario-box h4 { color: #f57f17; margin-top: 0; }
+.article-body .cost-table, .article-body .compare-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+.article-body .cost-table th, .article-body .cost-table td { padding: 12px 16px; border-bottom: 1px solid #eee; text-align: left; }
+.article-body .cost-table th { background: #f0f7ff; font-weight: 600; }
+.article-body .compare-table th, .article-body .compare-table td { padding: 10px 14px; border: 1px solid #ddd; text-align: center; }
+.article-body .compare-table th { background: #1a73e8; color: #fff; }
+.article-body .compare-table tr:nth-child(even) { background: #f9f9f9; }
+.article-body .stat-highlight { display: inline-block; background: #1a73e8; color: #fff; padding: 2px 10px; border-radius: 4px; font-weight: 600; }
+.article-body .color-demo { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+.article-body .color-item { padding: 8px 16px; border-radius: 6px; font-size: 14px; font-weight: 600; }
+.article-body .color-green { background: #e8f5e9; color: #2e7d32; border: 2px solid #4caf50; }
+.article-body .color-orange { background: #fff3e0; color: #e65100; border: 2px solid #ff9800; }
+.article-body .color-red { background: #ffebee; color: #c62828; border: 2px solid #f44336; }
+.article-body .color-blue { background: #e3f2fd; color: #1565c0; border: 2px solid #2196f3; }
+.back-link { display: inline-flex; align-items: center; gap: 6px; color: #64748b; font-size: 14px; font-weight: 500; text-decoration: none; transition: color 0.2s; }
+.back-link:hover { color: #1d4ed8; }
+.article-page { background: #fff; }
+.related-posts { margin: 64px auto 0; padding-top: 40px; border-top: 2px solid #e2e8f0; max-width: 720px; }
+.related-posts h3 { font-size: 20px; font-weight: 700; margin-bottom: 24px; color: #1e293b; }
+.related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.related-card { display: block; padding: 20px; background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0; text-decoration: none; transition: all 0.2s; }
+.related-card:hover { border-color: #3b82f6; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+.related-card .article-tag { margin-bottom: 8px; display: inline-block; }
+.related-card h4 { font-size: 16px; font-weight: 600; line-height: 1.4; margin-bottom: 8px; color: #1e293b; }
+.related-card:hover h4 { color: #1d4ed8; }
+.related-card .article-date { font-size: 13px; color: #64748b; }
+@media (max-width: 768px) {
+  .related-grid { grid-template-columns: 1fr; }
+  .article-hero h1 { font-size: 24px; }
+  .article-hero { padding: 40px 0 24px; }
+  .article-body { padding: 24px 0; }
+}
+</style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">普托云联</div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="solutions.html">解决方案</a></li>
+                <li><a href="products.html">产品中心</a></li>
+                <li><a href="cases.html">客户案例</a></li>
+                <li><a href="news.html">新闻中心</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+            </ul>
+            <div class="lang-switch">
+                <a href="index.html">简</a>
+                <a href="../tw/index.html">繁</a>
+                <a href="../en/index.html">EN</a>
+            </div>
+        </div>
+    </nav>
+<div class="article-hero">
+    <div class="container">
+        <a href="news.html" class="back-link" style="color: rgba(255,255,255,0.8);">← 返回新闻列表</a>
+        <div>
+            <span class="article-tag" style="background: rgba(255,255,255,0.2); color: #fff; padding: 4px 14px; border-radius: 100px; font-size: 12px; font-weight: 600;">行业干货</span>
+        </div>
+        <h1>模具用废了才后悔没早保养？这套几十万的模具"带伤"生产一个月，一崩就是十几万——给每套模具装上「模次表」，寿命到点自动报警</h1>
+        <span style="font-size: 14px; opacity: 0.8;">2026-12-28</span>
+    </div>
+</div>
+
+<main class="article-page">
+    <div class="container">
+        
+        <article class="article-content">
+            
+            
+
+            <div class="article-body">
+                <p>对一位注塑厂老板来说，厂里最贵的东西是什么？</p>
+
+                <p>不是那几台注塑机，也不是仓库里堆的原料，而是——<strong>那几套几十万、上百万的精密模具。</strong>一台机器坏了可以修、可以换，一套精密模具崩了，几十万说没就没了。</p>
+
+                <p>可偏偏，模具这种全厂最贵的资产，很多厂管得最粗。一套模具从进厂到报废，用了多少模次、该不该保养、是不是在"带伤"生产——<strong>全凭老师傅的记忆，凭感觉。</strong></p>
+
+                <p>老师傅记得住的时候，模具还凑合能用；老师傅一走、活一忙，模具就开始"带病上岗"。等哪天模具突然崩了，或者做出来的产品全废了，你才发现：<strong>这套几十万的模具，早就该保养了。</strong></p>
+
+                <p><strong>模具不是突然坏的，是你从来不知道它打了多少模次、寿命到点没有。</strong></p>
+
+                <div class="scenario-box">
+                    <h4>💡 一套模具，崩得猝不及防</h4>
+                    <p>老板有一副汽车零部件的精密模具，买的时候花了八十多万，是厂里的"摇钱树"。</p>
+                    <p>这几个月订单忙，模具天天连轴转。老师傅偶尔嘀咕一句"这套模该保养了"，但订单催得紧，谁也没顾上。</p>
+                    <p>其实这套模具已经"带伤"干了一个月：模腔边上有条细裂纹、几根顶针有点磨损，每次打出来的产品，尺寸都在悄悄往偏差的方向走。</p>
+                    <p>可没人发现——因为谁也不知道这套模到底打了多少模次、是不是早该停下来保养了。</p>
+                    <p>直到那天深夜，模具"咔"地一声崩了，模芯断裂，整套模具直接报废。</p>
+                    <p>老板连夜赶到车间，看着那套八十万的模具，心疼得说不出话。更糟的是，崩模前那一整批货，尺寸全偏了，客户直接退货。</p>
+                    <p>他一算账：<strong>模具报废八十万，加上退回来的那批货，一夜之间一百多万没了。</strong></p>
+                    <p>他盯着屏幕叹气："<strong>我要的不是'模具坏了再修'，是一张能告诉我'这套模该保养了'的模次表。</strong>"</p>
+                </div>
+
+                <p class="highlight">模具管理的本质，不是"模具够不够多、坏了赶紧修"，而是"每套模具用了多少模次、寿命到点没有、是不是带伤在生产"——崩模不能等到崩了才知道。</p>
+
+                <p>别觉得这是个例。在注塑行业，<strong>"模具坏了才修、崩了才换"是最贵的糊涂账</strong>——一套几十万的精密模具，多打十万模、少崩一次，就是几十万的利润；反过来，带伤生产一个月，崩一套模、退一批货，损失直接上百万。</p>
+
+                <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+                <h2>🔍 模具为什么总在"带伤作业"？</h2>
+
+                <p>因为模具太贵，坏了修、崩了换，大家都把注意力放在"坏了怎么办"，却没人在"坏之前"盯住它的寿命。模次靠人记、保养靠感觉、带伤没人发现。</p>
+
+                <table class="cost-table">
+                    <tr>
+                        <th>出问题的根源</th>
+                        <th>说明</th>
+                    </tr>
+                    <tr>
+                        <td>模次靠人记</td>
+                        <td>老师傅记得住，人一走、活一忙就断档，模具打了多少模次没人知道</td>
+                    </tr>
+                    <tr>
+                        <td>保养靠感觉</td>
+                        <td>该保养的时候没人提醒，模具超期服役、提前报废</td>
+                    </tr>
+                    <tr>
+                        <td>带伤没人发现</td>
+                        <td>模腔裂纹、顶针磨损继续生产，做出来的产品批量尺寸偏差</td>
+                    </tr>
+                    <tr>
+                        <td>寿命没预警</td>
+                        <td>模具崩了才知道，损失已经发生，追悔莫及</td>
+                    </tr>
+                    <tr>
+                        <td>台账不清</td>
+                        <td>每套模具用了多少次、修过几次、花过多少钱，没人说得清</td>
+                    </tr>
+                    <tr>
+                        <td>投资靠拍脑袋</td>
+                        <td>模具该修、该换、该报废，没有数据支撑，只能凭感觉</td>
+                    </tr>
+                </table>
+
+                <p>这些"坏了才管"的盲区，藏着多少损失？</p>
+
+                <ul style="padding-left: 20px;">
+                    <li><strong>崩模损失</strong>——一套精密模具几十万上百万，崩了直接报废</li>
+                    <li><strong>批量报废</strong>——带伤生产做出来的货，尺寸全偏，客户退货</li>
+                    <li><strong>交期延误</strong>——模具坏了临时修、临时找，订单交期一拖再拖</li>
+                    <li><strong>资产浪费</strong>——模具没到寿命就报废，投资回报大打折扣</li>
+                </ul>
+
+                <p>最要命的是，这些问题<strong>大多发生在"没人记、没人盯"的那一步</strong>。</p>
+
+                <p>等你知道模具该保养了，它已经崩了；等你知道产品尺寸偏了，货已经退了。模具管理的关键，从来不是"模具够不够多、坏了有没有人修"，而是<strong>"你能不能知道每套模具用了多少模次、什么时候该保养、是不是在带伤生产"</strong>。</p>
+
+                <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+                <h2>📱 MES 怎么管？给每套模具装上「模次表」</h2>
+
+                <p>普托云联 MES 的模具管理逻辑，核心一句话——</p>
+
+                <p><strong>给每套模具装上一张"模次表"：每打一模自动 +1，寿命到点自动报警，保养、维修全程留痕，该停的时候强制停机，不带伤生产。</strong></p>
+
+                <div class="color-demo">
+                    <span class="color-item color-green">✅ 模次自动计数 — 每打一模自动 +1，打了多少模次清清楚楚</span>
+                    <span class="color-item color-orange">✅ 寿命到点预警 — 保养模次/报废模次设定好，到点自动报警</span>
+                    <span class="color-item color-blue">✅ 模具履历 — 保养、维修、换件全程留痕，每套模具一份档案</span>
+                    <span class="color-item color-red">✅ 超限锁机 — 模次到点强制停机，不带伤生产</span>
+                </div>
+
+                <p>它是这样工作的：</p>
+
+                <p><strong>1. 模次自动计数，寿命一目了然</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>每合模打一模，系统自动 +1，模具打了多少模次清清楚楚</li>
+                    <li>不用老师傅记、不用班长数，机器自己记，谁也改不了</li>
+                    <li>每套模具的"已打模次 / 剩余寿命"一目了然</li>
+                </ul>
+
+                <p><strong>2. 寿命到点预警，该保养自动提醒</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>给每套模具设定保养模次、报废模次，到点手机自动报警</li>
+                    <li>该保养了、该换顶针了、该清模腔了，系统提前提醒，不再靠人想起来</li>
+                    <li>从"坏了才修"变成"到点就保"</li>
+                </ul>
+
+                <p><strong>3. 保养、模修全程留痕，模具履历完整</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>每次保养、维修、换件，时间、项目、师傅、成本都记在档案里</li>
+                    <li>模具从进厂到报废，一套完整的"履历本"，翻出来就是一部账</li>
+                    <li>哪套模具费钱、哪套模具耐用，数据说话</li>
+                </ul>
+
+                <p><strong>4. 超限锁机拦截，不带伤生产</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>模次到点、保养未做，系统强制停机，不带伤生产</li>
+                    <li>模具状态异常，第一时间拦在批量之前</li>
+                    <li>崩模、退货的损失，从源头上掐断</li>
+                </ul>
+
+                <p><strong>模具管理不是多记一个数，而是让全厂最贵的资产，每一分钱都花得明白、用得值。模次计数了、寿命预警了、履历留痕了、超限锁机了，崩模就再也藏不住、躲不掉。</strong></p>
+
+                <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+                <h2>🔥 上线前后对比：从"坏了才修"到"到点就保"</h2>
+
+                <table class="compare-table">
+                    <tr>
+                        <th>维度</th>
+                        <th>上线前</th>
+                        <th>上线后</th>
+                    </tr>
+                    <tr>
+                        <td>模次记录</td>
+                        <td>靠老师傅记，人一走就断档</td>
+                        <td>系统自动计数，每打一模 +1</td>
+                    </tr>
+                    <tr>
+                        <td>保养时机</td>
+                        <td>凭感觉，想起来才保</td>
+                        <td>模次到点自动提醒</td>
+                    </tr>
+                    <tr>
+                        <td>带伤生产</td>
+                        <td>崩了、退货了才发现</td>
+                        <td>提前预警、超限锁机拦截</td>
+                    </tr>
+                    <tr>
+                        <td>模具台账</td>
+                        <td>一堆纸、记不清</td>
+                        <td>每套模具一份电子档案</td>
+                    </tr>
+                    <tr>
+                        <td>崩模损失</td>
+                        <td>事后追悔，几十万打水漂</td>
+                        <td>事前预防，崩模归零</td>
+                    </tr>
+                    <tr>
+                        <td>模具决策</td>
+                        <td>该修该换靠拍脑袋</td>
+                        <td>模次、履历数据支撑</td>
+                    </tr>
+                </table>
+
+                <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+                <h2>🎯 更深层的逻辑</h2>
+
+                <p>模具管理这件事，表面上是"数模次、排保养"，本质上是<strong>"让全厂最贵的资产，每一分钱都花得明明白白、用得值回票价"</strong>。</p>
+
+                <p>工厂的利润，很多时候不是"卖得多赚得多"，而是<strong>"别让最贵的资产白白报废"</strong>。一套八十万的模具，多打十万模、少崩一次，就是几十万的利润。</p>
+
+                <p>所以问题的关键，从来不是"模具够不够多、坏了有没有人修"，而是<strong>"你能不能知道每套模具用了多少模次、什么时候该保养、是不是在带伤生产"</strong>。</p>
+
+                <p>MES 解决的是什么？</p>
+
+                <p><strong>不是"模具坏了再找人修"——是"让每一套模具都有一张模次表：打多少模清清楚楚，寿命到点自动报警，该保养保养、该停机停机"。</strong></p>
+
+                <p>模次计数了，寿命就看得见；寿命预警了，保养就赶得及；履历留痕了，账就算得清；超限锁机了，崩模就拦得住。从"坏了才修、崩了才悔"，到"到点就保、带伤就停"，这一步，是工厂把最贵的资产，从"黑箱"管到"明账"的开始。</p>
+
+                <p>模具的命，藏在每一张"模次清晰、寿命到点就报警"的模次表里。</p>
+
+                <div class="quote-box">
+                    <p style="margin: 0;"><strong>"以前模具在我这就是个'黑箱'，用了多少模次、该不该保养，全靠老师傅记。老师傅一请假，模具就没人管了。那套八十多万的模具崩了那晚，我才知道它早就该保养了——可没人提醒我。后来上了模具管理，每打一模系统自动记一次，寿命到点手机就报警，哪套模该保养、哪套模带伤了，清清楚楚。现在崩模一次都没发生过，光这套模具就多打了十几万模。"</strong></p>
+                    <p style="margin: 8px 0 0 0; font-size: 14px; color: #999;">—— 广东某注塑厂老板，上线模具管理模块后，通过模次计数 + 寿命预警 + 模具履历 + 超限锁机，把模具从"坏了才修"变成"到点就保"，崩模损失归零</p>
+                </div>
+
+                <p>模具管理这件事，最怕的不是"模具不够多"，而是<strong>"最贵的资产没人盯寿命，崩了才追悔莫及"</strong>。</p>
+
+                <p>给每套模具装上「模次表」，把模次、寿命、履历一项项盯清楚，<strong>你才真正守住了工厂最贵的家底</strong>。</p>
+
+                <div style="text-align: center; padding: 30px 0; background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%); color: white; border-radius: 12px; margin-top: 30px;">
+                    <h3 style="margin-bottom: 8px;">普托云联 · MES 制造执行系统</h3>
+                    <p style="opacity: 0.9; margin-bottom: 16px;">模具管理模块 — 模次计数 + 寿命预警 + 模具履历 + 超限锁机，让每套模具都有一张「模次表」</p>
+                    <p style="font-size: 14px; opacity: 0.8;">深圳市普托云联技术有限公司</p>
+                    <p style="font-size: 14px; opacity: 0.8;"><a href="https://tjskynet.com" style="color: #fff;">tjskynet.com</a></p>
+                </div>
+            </div>
+        
+<div class="related-posts">
+  <h3>📖 推荐阅读</h3>
+  <div class="related-grid">
+    <a href="news-detail-10.html" class="related-card">
+      <span class="article-tag industry-tag">行业干货</span>
+      <h4>找一套模具要 30 分钟？米其林沈阳工厂用这招缩短到 30 秒</h4>
+      <span class="article-date">2026-04-20</span>
+    </a>
+    <a href="news-detail-21.html" class="related-card">
+      <span class="article-tag industry-tag">行业干货</span>
+      <h4>设备坏了才修？一年非计划停机 127 次降到 12 次 — 设备/模具保养系统</h4>
+      <span class="article-date">2026-07-06</span>
+    </a>
+    <a href="news-detail-34.html" class="related-card">
+      <span class="article-tag industry-tag">行业干货</span>
+      <h4>班长一句"差不多"，2000 件全部返工？给首件确认装「电子卡尺」</h4>
+      <span class="article-date">2026-11-30</span>
+    </a>
+    <a href="news-detail-37.html" class="related-card">
+      <span class="article-tag industry-tag">行业干货</span>
+      <h4>一台机器天天带病烧钱，混在平均数据里谁也看不见？给每台机器装上「体检单」</h4>
+      <span class="article-date">2026-12-21</span>
+    </a>
+  </div>
+</div>
+        </article>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>© 2026 深圳市普托云联技术有限公司 粤ICP备16060739号-1</p>
+    </div>
+</footer>
+</body>
+</html>
